@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-340 -317 680 634" fill="none">
+<defs>
+<radialGradient id="pool"><stop stop-color="#13fac9" stop-opacity=".52"/><stop offset=".52" stop-color="#0ac9a0" stop-opacity=".18"/><stop offset="1" stop-color="#005672" stop-opacity="0"/></radialGradient>
+<linearGradient id="surface" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#1a807f"/><stop offset=".25" stop-color="#103e4c"/><stop offset=".58" stop-color="#08242f"/><stop offset=".88" stop-color="#11525d"/><stop offset="1" stop-color="#21bfa6"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#cfffff"/><stop offset=".025" stop-color="#208a88"/><stop offset=".08" stop-color="#09454d"/><stop offset=".39" stop-color="#097e79"/><stop offset=".48" stop-color="#35dbc2"/><stop offset=".5" stop-color="#e6fffc"/><stop offset=".518" stop-color="#3fbbaa"/><stop offset=".56" stop-color="#096667"/><stop offset=".76" stop-color="#052732"/><stop offset=".94" stop-color="#117678"/><stop offset="1" stop-color="#aaffed"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="#51ffcf"/><stop offset=".19" stop-color="#5fbab9"/><stop offset=".49" stop-color="white"/><stop offset=".68" stop-color="#17d7b5"/><stop offset=".85" stop-color="#9efff2"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<pattern id="mesh" width="36" height="20" patternUnits="userSpaceOnUse"><path d="M0 0L36 20M0 20L36 0" stroke="#aaffff" stroke-opacity=".16" stroke-width=".7"/></pattern>
+<path id="lid" d="M-201-10L-23-111Q0-124 23-111L201-10Q219 0 201 10L23 111Q0 124-23 111L-201 10Q-219 0-201-10Z"/>
+<path id="edge" d="M-210 0V20Q-210 25-201 30L-23 131Q0 144 23 131L201 30Q210 25 210 20V0Q210 5 201 10L23 111Q0 124-23 111L-201 10Q-210 5-210 0Z"/>
+<g id="layer">
+<use href="#edge" stroke="#16efcc" stroke-width="5" filter="url(#glow)" opacity=".65"/>
+<use href="#edge" fill="url(#side)" stroke="#65efda" stroke-width="1.2"/>
+<use href="#lid" fill="url(#surface)" stroke="url(#rim)" stroke-width="2"/>
+<use href="#lid" fill="url(#mesh)"/>
+<use href="#lid" transform="scale(.958 .938)" stroke="url(#rim)" opacity=".58"/>
+<path d="M-206 11L-18 118Q0 128 18 118L206 11" stroke="#c3fff6" opacity=".43"/>
+<path d="M-179 33l6 3m5 3 6 3m5 3 6 3" stroke="#c1fff2" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="pin"><circle r="11" fill="#00ffbc" filter="url(#glow)" opacity=".72"/><circle r="4" fill="#8effeb"/><circle r="8" stroke="#31ffd1" opacity=".38"/></g>
+<g id="wires" stroke="#36c9b4" stroke-width="1.35">
+<path opacity=".45" d="M-10 127l-152 88h-57l-70 41M-50 90l-160 92h-74l-34 20M-113 87l-103 59h-49l-55-32M-115 36l-102 58h-61l-49-29M-120-6l-103 59-100-57M-126-85l-72-42v-52l-75-43M-120-122l-35-20v-72l-82-47M-125-72l-129-74h-49M-212-44l-63-36h-45"/>
+<path stroke-dasharray="3 7" opacity=".65" d="M-210-123V117M-248-90V75M-155-230v184M-96 100v128l-84 50"/>
+<use href="#pin" x="-248" y="-90"/><use href="#pin" x="-219" y="215"/><use href="#pin" x="-278" y="94"/><use href="#pin" x="-155" y="-214"/>
+</g>
+<path id="code" d="M-46-31-100 0-46 31M46-31 100 0 46 31M24-53-24 53" stroke-linejoin="round" stroke-linecap="round"/>
+</defs>
+<ellipse rx="322" ry="265" fill="url(#pool)"/>
+<use href="#wires"/><use href="#wires" transform="scale(-1 1)"/>
+<ellipse cy="146" rx="292" ry="169" fill="url(#pool)"/>
+<use href="#lid" transform="translate(0 141) scale(1.18)" stroke="#4ad9c0" stroke-dasharray="4 6" opacity=".6"/>
+<use href="#layer" y="100"/>
+<ellipse cy="96" rx="224" ry="126" fill="url(#pool)"/>
+<use href="#layer" y="-5"/>
+<ellipse cy="-8" rx="232" ry="135" fill="url(#pool)"/>
+<use href="#layer" y="-110"/>
+<g transform="translate(0 -111)"><use href="#code" stroke="#19faca" stroke-width="21" filter="url(#glow)"/><use href="#code" stroke="#baffed" stroke-width="13"/></g>
+<path stroke="#54d1c3" stroke-dasharray="4 6" d="M0-290v51M0 246v44M-210-90V98M210-90V98" opacity=".6"/>
+<use href="#pin" y="-285"/><use href="#pin" y="290"/>
+</svg>
